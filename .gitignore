@@ -1,0 +1,36 @@
+# DQOps runtime
+.credentials/
+.data/
+.index/
+.logs/
+bin/
+jars/
+.DQO_USER_HOME
+.localsettings.dqosettings.yaml
+
+# DQOps scaffold (достаточно sources/)
+patterns/
+settings/
+rules/
+checks/
+sensors/
+dictionaries/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+yolo11n.pt
+*.pt
+
+# Семинары и черновики
+goals
+8_2_EvidentlyAI.ipynb
+*_lambda_kappa_architecture.ipynb
+*_EvidentlyAI.ipynb
+
+# Локальные медиа (ноутбук качает через gdown)
+data/
+HW8_building_and_person.mp4
+HW8_building_and_person_processed.gif
+building_and_person-processed.mp4

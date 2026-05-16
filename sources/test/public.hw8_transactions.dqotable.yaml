@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://cloud.dqops.com/dqo-yaml-schema/TableYaml-schema.json
+apiVersion: dqo/v1
+kind: table
+spec:
+  columns:
+    id:
+      type_snapshot:
+        column_type: int32
+        nullable: false
+    user_id:
+      type_snapshot:
+        column_type: int32
+        nullable: false
+    amount:
+      type_snapshot:
+        column_type: double
+        nullable: false
+    created_at:
+      type_snapshot:
+        column_type: datetime
+        nullable: true
